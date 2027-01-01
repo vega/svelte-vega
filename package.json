@@ -18,7 +18,7 @@
 		"release": "yarn workspace svelte-vega semantic-release --branches main"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.29.0",
+		"@babel/core": "^7.29.21",
 		"@babel/eslint-parser": "^7.29.20",
 		"@eslint/js": "^10.0.1",
 		"@tsconfig/svelte": "^5.0.8",
