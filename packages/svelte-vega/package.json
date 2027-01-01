@@ -46,7 +46,7 @@
 		"@typescript-eslint/eslint-plugin": "^8.62.1",
 		"@typescript-eslint/parser": "^8.62.1",
 		"eslint": "^9.39.2",
-		"eslint-config-prettier": "^10.1.8",
+		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-svelte": "^3.16.0",
 		"prettier": "^3.9.4",
 		"prettier-plugin-svelte": "^4.1.1",
