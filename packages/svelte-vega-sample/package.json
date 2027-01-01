@@ -19,7 +19,7 @@
 	"devDependencies": {
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tsconfig/svelte": "^5.0.8",
-		"svelte": "^5.56.4",
+		"svelte": "^5.63.1",
 		"svelte-check": "^4.7.6",
 		"svelte-preprocess": "^6.0.3",
 		"typescript": "^6.0.3",
